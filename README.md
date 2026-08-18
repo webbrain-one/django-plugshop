@@ -1,3 +1,5 @@
+
+
 Django Plugshop
 ===============
 
@@ -7,7 +9,7 @@ Requirements
 ============
 
 1. [django](https://github.com/django/django/) >= 1.4, <=1.5
-2. [django-mptt](https://github.com/django-mptt/django-mptt/)
+2. [django-mptt](https://github.com/django-mptt/django-mptt/) >= 0.5.2
 
 Installation
 ============
